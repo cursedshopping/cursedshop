@@ -1,0 +1,1 @@
+# cursedshop
